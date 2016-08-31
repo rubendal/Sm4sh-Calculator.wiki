@@ -8,4 +8,4 @@ The wiki is to solve doubts regarding some terms used and documenting research a
 
 * [Glossary](https://github.com/rubendal/Sm4sh-Calculator/wiki/Glossary)
 * [Documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/Documentation)
-* [TSV Generator](https://github.com/rubendal/Sm4sh-Calculator/wiki/Data)
+* [TSV Generator](https://github.com/rubendal/Sm4sh-Calculator/wiki/TSV-Generator)
