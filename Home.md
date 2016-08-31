@@ -2,7 +2,7 @@ Welcome to the Sm4sh-Calculator wiki!
 
 This application was made to improve Smash 4 knowledge regarding knockback and in-game data in order to improve combos and player knowledge when playing the game in any level
 
-The wiki is to solve doubts, documenting research, formulas and process done in the calculator and in-game
+The wiki is to solve doubts regarding some terms used and documenting research and formulas used in the calculator and in-game 
 
 ## Links
 

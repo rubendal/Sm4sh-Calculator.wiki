@@ -1,8 +1,8 @@
 ## TSV Generator
 
-Using the TSV Generator you can create data tables with knockback results for various cases such as using all moves on a certain character at certain percentage or use a move on all characters with different rage multiplier and many other cases
+Using the TSV Generator you can create data tables with knockback results for various cases such as using all moves on a certain character at certain percentage or use a move on all characters with different rage multiplier and many other cases you input with the options available
 
-This data can be used in additional data processing tools (such as R, Excel and others) these wiki page will describe the table format the application gives
+This data can be used in additional data processing tools (such as R, Excel and others), this wiki page will describe the table format the application gives as a file and an explanation about the columns values
 
 ## Format
 
