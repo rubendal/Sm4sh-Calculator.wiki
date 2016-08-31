@@ -1,1 +1,11 @@
 Welcome to the Sm4sh-Calculator wiki!
+
+This application was made to improve Smash 4 knowledge regarding knockback and in-game data in order to improve combos and player knowledge when playing the game in any level
+
+The wiki is to solve doubts, documenting research, formulas and process done in the calculator and in-game
+
+## Links
+
+* [Glossary](https://github.com/rubendal/Sm4sh-Calculator/wiki/Glossary)
+* [Documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/Documentation)
+* [TSV Generator](https://github.com/rubendal/Sm4sh-Calculator/wiki/Data)

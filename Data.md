@@ -1,0 +1,51 @@
+## TSV Generator
+
+Using the TSV Generator you can create data tables with knockback results for various cases such as using all moves on a certain character at certain percentage or use a move on all characters with different rage multiplier and many other cases
+
+This data can be used in additional data processing tools (such as R, Excel and others) these wiki page will describe the table format the application gives
+
+## Format
+
+As the app name implies the generated file is a .tsv file (tab separated values), each column is separated by a tab `\t` and each row by a new line `\n`
+
+## Columns
+
+### Character data
+
+* **attacker**: Attacker character name
+* **attacker_modifier**: Attacker modifier name
+* **attacker_name**: Attacker name as displayed in the calculator "name (modifier name)"
+* **target**: Target character name
+* **target_modifier**: Target modifier name
+* **target_name**: Target name as displayed in the calculator "name (modifier name)"
+* **attacker_percent**: Attacker percentage
+* **rage**: Rage multiplier calculated with the attacker percentage
+* **target_percent**: Target percentage
+
+### Move data
+
+* **move**: Move's name
+* **base_damage**: Move's base damage
+* **damage**: Damage dealt to the target after modifiers, smash charge and staleness
+* **staleness**: Amount of times the move was on the staleness queue, the value -1 is used for ignored staleness
+* **staleness_multiplier**: Damage multiplier applied by staleness
+* **angle**: Move's angle
+* **bkb**: Move's BKB
+* **kbg**: Move's kbg
+
+### Knockback data
+
+* **kb**: Knockback calculated
+* **kb_x**: Horizontal component of kb
+* **kb_y**:  Vertical component of kb
+* **launch_angle**: Angle the target was launched affected by DI
+* **hitstun**: Amount of frames the target is in hitstun
+* **tumble**: true if target enters tumble, false if not
+* **can_jab_lock**: true if the target can be jab locked, false if not
+
+### Distance data
+
+* **horizontal_distance**: Non-negative value of horizontal distance travelled while in hitstun
+* **vertical_distance**: Non-negative value of vertical distance travelled while in hitstun
+* **x_position**: Horizontal position the target will be after hitstun, can be negative depending on the launch angle
+* **y_position**: Vertical position the target will be after hitstun, can be negative depending on the launch angle
