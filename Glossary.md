@@ -4,7 +4,7 @@
 | Stale-move negation | A damage multiplier that varies depending on the amount of times a move is in a 9 slot recently used moves queue |
 | Knockback | Can be seen as amount of force a player will be launched |
 | BKB | Base KnockBack, minimum amount of knockback done regardless of damage and percent, affected by knockback modifiers |
-| WBKB | Weight-Based KnockBack, it's a special flag that changes the knockback formula to use weight as a factor instead of damage and percentage, these moves will deal the same knockback regardless of damage and percentage, however it is affected by target modifiers, rage and special knockback multipliers like crounch cancel and charging smash when hit |
+| WBKB | Weight-Based KnockBack, it's a special flag that changes the knockback formula to use weight as a factor instead of damage and percentage, these moves will deal the same knockback regardless of damage and percentage, however it is affected by target modifiers, rage and special knockback multipliers like crouch cancel and charging smash when hit |
 | KBG | KnockBack Growth, in the knockback formula describes how much damage and percent scales, higher KBG = Higher knockback at higher percent or increased damage, lower KBG = lower knockback increase at higher percent or damage, affected by knockback modifiers |
 | Sakurai angle | Move angle coded with value 361, it changes depending on knockback dealt and the character is in the ground (from 0 to 40 degrees) or the character is in the air (always 45 degrees) |
 | X/Y | Since knockback can be seen as a vector, X represents knockback horizontal component and Y represents knockback vertical component |
