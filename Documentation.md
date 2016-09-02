@@ -10,7 +10,9 @@ staleness = 1 - ∑(Si/100)
 
 ### Rage
 If percent < 35, rage = 1
+
 If percent > 150, rage = 1.15
+
 For percent between 35 and 150 use the formula
 ```
 rage = 1 + ((percent - 35) * (1.15 - 1) / (150 - 35))
