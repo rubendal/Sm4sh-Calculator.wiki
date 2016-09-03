@@ -36,6 +36,24 @@ Real hitstun frames
 hitstun = floor(knockback * 0.4) - 1
 ```
 
+### Launch Speed
+*In-game param: battle_object, group 0, name 21, value: 0.03*
+```
+launchSpeed = knockback * 0.03;
+```
+
+### Gravity knockback boost/decrease
+Vertical knockback is affected by gravity if the target enters tumble, currently not using in-game formula since Brawl's formula isn't working with Smash 4 calculations and the real formula hasn't been discovered
+
+*In-game param: fighter_param_common, name 280, value: 0.075*
+*In-game param: fighter_param_common, name 281, value: 5*
+```
+Brawl's formula
+verticalKnockback += (gravity - 0.075) * 5
+```
+
+Current calculator formula uses an approximation based on in-game results based on Marth vertical knockback is reduced by the gravity influence when Brawl's formula gives a boost of 0 and compared with most members of the cast even if these param values exist in Smash 4, real formula is being researched through param editing and testing
+
 ## Mechanics
 
 ### Tumble
@@ -68,13 +86,10 @@ In-game there can be seen two types of speeds that affect the target position pe
 
 When hit, the target enters hitlag and makes character speed = 0, during hitstun you cannot change character speed using inputs but gravity will be used each frame when not grounded
 
-Launch speed is calculated with the formula
-
-*In-game param: battle_object, group 0, name 21, value: 0.03*
+Launch speed is calculated with the launch speed formula using the horizontal and vertical component of knockback
 ```
-launchSpeed = knockback * 0.03
 horizontalLaunchSpeed = knockback * cos(launchAngle) * 0.03
-verticalLaunchSpeed = knockback * sin(launchAngle) * 0.03
+verticalLaunchSpeed = ((knockback * sin(launchAngle)) + additionalGravityKB) * 0.03
 ```
 
 Launch speed decreases each frame using a decay value until speed equals 0 or the character enters an input out of hitstun
@@ -90,6 +105,9 @@ Gravity and fall speed are added if character is in the air, it uses the followi
 verticalCharacterSpeed -= gravity;
 verticalCharacterSpeed = Max(verticalCharacterSpeed, -fall_speed)
 ```
+
+Each frame gravity decreases vertical Character speed however this speed cannot be lower than the character's fall speed
+
 If character is in the ground
 ```
 verticalCharacterSpeed = 0
@@ -97,8 +115,6 @@ horizontalCharacterSpeed -= traction
 ```
 
 Traction is applied each frame if launch speed is greater than 0
-
-Each frame gravity decreases vertical Character speed however this speed cannot be lower than the character's fall speed
 
 After these calculations character position is calculated each frame
 ```
