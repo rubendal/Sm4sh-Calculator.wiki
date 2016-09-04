@@ -2,6 +2,18 @@ Using the TSV Generator you can create data tables with knockback results for va
 
 This data can be used in additional data processing tools (such as R, Excel and others), this wiki page will describe the table format the application gives as a file and an explanation about the columns values
 
+## Limitations
+
+There are some limitations in the app such as maximum amount of calculations which can limit usage due to client performance
+
+*Maximum number of calculations that can be made per file is **200,000***
+
+An alert window should appear indicating this when attempting to generate a huge amount of calculations,  however you can manually generate multiple files and join them, try to plan the generation of several files for example
+
+* Separate percentage iterations using smaller intervals
+* Apply knockback modifiers manually and generate 3 files
+* Create files per character/move/staleness
+
 ## Format
 
 As the app name implies the generated file is a .tsv file (tab separated values), each column is separated by a tab `\t` and each row by a new line `\n`
@@ -33,6 +45,8 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 
 ### Knockback data
 
+* **kb_modifier**: Name of knockback modifier
+* **kb_multiplier**: Knockback modifier multiplier
 * **kb**: Knockback calculated
 * **kb_x**: Horizontal component of kb
 * **kb_y**:  Vertical component of kb
