@@ -6,7 +6,7 @@ This data can be used in additional data processing tools (such as R, Excel and 
 
 There are some limitations in the app such as maximum amount of calculations which can limit usage due to client performance
 
-*Maximum number of calculations that can be made per file is **200,000***
+_Maximum number of calculations that can be made per file is **200,000**_
 
 An alert window should appear indicating this when attempting to generate a huge amount of calculations,  however you can manually generate multiple files and join them, try to plan the generation of several files for example
 
