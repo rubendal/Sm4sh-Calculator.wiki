@@ -41,7 +41,7 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **staleness_multiplier**: Damage multiplier applied by staleness
 * **angle**: Move's angle
 * **bkb**: Move's BKB
-* **kbg**: Move's kbg
+* **kbg**: Move's KBG
 
 ### Knockback data
 
@@ -56,6 +56,7 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **can_jab_lock**: true if the target can be jab locked, false if not
 
 ### Distance data
+*Note: These values show NaN with moves that have special angles (higher than 361)*
 
 * **horizontal_distance**: Non-negative value of horizontal distance travelled while in hitstun
 * **vertical_distance**: Non-negative value of vertical distance travelled while in hitstun
