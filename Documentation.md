@@ -42,17 +42,21 @@ hitstun = floor(knockback * 0.4) - 1
 launchSpeed = knockback * 0.03;
 ```
 
-### Gravity knockback boost/decrease
-Vertical knockback is affected by gravity if the target enters tumble, currently not using in-game formula since Brawl's formula isn't working with Smash 4 calculations and the real formula hasn't been discovered
+### Gravity knockback increase
+Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
 
 *In-game param: fighter_param_common, name 280, value: 0.075*
 *In-game param: fighter_param_common, name 281, value: 5*
 ```
-Brawl's formula
-verticalKnockback += (gravity - 0.075) * 5
+verticalLaunchSpeed += 5 * (gravity - 0.075)
 ```
 
-Current calculator formula uses an approximation based on in-game results based on Marth vertical knockback is reduced by the gravity influence when Brawl's formula gives a boost of 0 and compared with most members of the cast even if these param values exist in Smash 4, real formula is being researched through param editing and testing
+Since launch speed is related with knockback, vertical knockback can be increased to equal the new vertical launch speed
+```
+verticalKnockback += (5 * (gravity - 0.075)) / 0.03
+```
+
+Since the formula increases launch speed directly instead of knockback, hitstun isn't affected
 
 ## Mechanics
 
