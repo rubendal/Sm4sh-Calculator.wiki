@@ -4,15 +4,17 @@ This data can be used in additional data processing tools (such as R, Excel and 
 
 ## Limitations
 
-There are some limitations in the app such as maximum amount of calculations which can limit usage due to client performance
+There are some limitations in the app such as maximum amount of rows that can be generated per click which can limit usage due to client performance
 
-_Maximum number of calculations that can be made per file is **100,000**_
+_Maximum number of rows that can be made using the Calculate and store button is **100,000**_
 
-An alert window should appear indicating this when attempting to generate a huge amount of calculations,  however you can manually generate multiple files and join them, try to plan the generation of several files for example
+_However you can store more than 100,000 rows in a session and download them in a single file_
+
+An alert window should appear indicating this when attempting to generate a huge amount of calculations,  however you can store calculations and download them in a single file
 
 * Separate percentage iterations using smaller intervals
-* Apply knockback modifiers manually and generate 3 files
-* Create files per character/move/staleness
+* Apply knockback modifiers manually and generate 3 times
+* Generate per character/move/staleness
 
 ## Format
 
