@@ -36,27 +36,12 @@ Real hitstun frames
 hitstun = floor(knockback * 0.4) - 1
 ```
 
+
 ### Launch Speed
 *In-game param: battle_object, group 0, name 21, value: 0.03*
 ```
 launchSpeed = knockback * 0.03;
 ```
-
-### Gravity knockback increase
-Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
-
-*In-game param: fighter_param_common, name 280, value: 0.075*
-*In-game param: fighter_param_common, name 281, value: 5*
-```
-verticalLaunchSpeed += 5 * (gravity - 0.075)
-```
-
-Since launch speed is related with knockback, vertical knockback can be increased to equal the new vertical launch speed
-```
-verticalKnockback += (5 * (gravity - 0.075)) / 0.03
-```
-
-Since the formula increases launch speed directly instead of knockback, hitstun isn't affected
 
 ## Mechanics
 
@@ -81,7 +66,19 @@ Some examples of these cases:
 * Spikes that deal less or equal than 80 KB
 * Moves with angle 0 or 180 degrees
 
-### Knockback, speed and distance
+### Gravity launch speed increase
+Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
+
+*In-game param: fighter_param_common, name 280, value: 0.075*
+
+*In-game param: fighter_param_common, name 281, value: 5*
+```
+verticalLaunchSpeed += 5 * (gravity - 0.075)
+```
+
+Since the formula increases launch speed directly instead of knockback, hitstun isn't affected
+
+### Knockback, speed and distance launched
 Knockback can be seen as a force vector that launches the target, the higher the knockback the speed the target is launched is faster and the distance travelled increases
 
 In-game there can be seen two types of speeds that affect the target position per frame
@@ -93,7 +90,7 @@ When hit, the target enters hitlag and makes character speed = 0, during hitstun
 Launch speed is calculated with the launch speed formula using the horizontal and vertical component of knockback
 ```
 horizontalLaunchSpeed = knockback * cos(launchAngle) * 0.03
-verticalLaunchSpeed = ((knockback * sin(launchAngle)) + additionalGravityKB) * 0.03
+verticalLaunchSpeed = ((knockback * sin(launchAngle)) * 0.03) + gravitylaunchspeed
 ```
 
 Launch speed decreases each frame using a decay value until speed equals 0 or the character enters an input out of hitstun
@@ -124,4 +121,32 @@ After these calculations character position is calculated each frame
 ```
 horizontal_position += horizontalLaunchSpeed + horizontalCharacterSpeed
 vertical_position += verticalLaunchSpeed + verticalCharacterSpeed
+```
+
+### DI
+DI or Directional Influence is used to change the launch angle before being launched, it uses the angle the control stick is held at the last frame of hitlag
+
+*In-game param: fighter_param_common, name 282, value: 0.17*
+```
+Angles in radians
+launchAngle = 0.17 * Math.sin((stickAngle-moveAngle));
+
+Angles in degrees
+launchAngle = 9.74 * Math.sin((stickAngle-moveAngle));
+```
+
+### Vectoring
+Vectoring was changed in patch 1.0.4, since then vectoring is impossible with some vertical launch angles, however it's still present in the game
+
+Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI
+
+*In-game param: fighter_param_common, name 283, value: 1.095*
+
+*In-game param: fighter_param_common, name 284, value: 0.92*
+```
+Vectoring at the launch speed direction
+launchSpeed *= 1.095
+
+Vectoring at opposite direction
+launchSpeed *= 0.92
 ```
