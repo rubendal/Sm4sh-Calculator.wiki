@@ -56,6 +56,9 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **hitstun**: Amount of frames the target is in hitstun
 * **tumble**: true if target enters tumble, false if not
 * **can_jab_lock**: true if the target can be jab locked, false if not
+* **vectoring_multiplier**: Multiplier used when vectoring
+* **horizontal_launch_speed**: Horizontal launch speed
+* **vertical_launch_speed**: Vertical launch speed
 
 ### Distance data
 *Note: These values show NaN with moves that have special angles (higher than 361)*

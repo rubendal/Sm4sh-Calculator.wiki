@@ -72,10 +72,10 @@ DI or Directional Influence is used to change the launch angle before being laun
 *In-game param: fighter_param_common, name 282, value: 0.17*
 ```
 Angles in radians
-launchAngle = moveAngle + (0.17 * Math.sin(stickAngle-moveAngle));
+launchAngle = moveAngle + (0.17 * sin(stickAngle-moveAngle));
 
 Angles in degrees
-launchAngle = moveAngle + (9.74 * Math.sin(stickAngle-moveAngle));
+launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle));
 ```
 
 ### Vectoring
@@ -92,6 +92,9 @@ launchSpeed *= 1.095
 
 Vectoring at opposite direction
 launchSpeed *= 0.92
+
+No vectoring
+launchSpeed *= 1
 ```
 
 ### Gravity launch speed increase
@@ -117,8 +120,8 @@ When hit, the target enters hitlag and makes character speed = 0, during hitstun
 
 Launch speed is calculated with the launch speed formula using the horizontal and vertical component of knockback
 ```
-horizontalLaunchSpeed = knockback * cos(launchAngle) * 0.03
-verticalLaunchSpeed = ((knockback * sin(launchAngle)) * 0.03) + gravitylaunchspeed
+horizontalLaunchSpeed = (knockback * cos(launchAngle) * 0.03) * vectoring
+verticalLaunchSpeed = (((knockback * sin(launchAngle)) * 0.03) + gravitylaunchspeed) * vectoring
 ```
 
 Launch speed decreases each frame using a decay value until speed equals 0 or the character enters an input out of hitstun
