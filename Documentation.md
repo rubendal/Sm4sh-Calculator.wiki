@@ -56,7 +56,7 @@ As a result when an attack deals more than 80 KB the target will enter tumble
 ### Jab lock
 Jab lock mechanic: During non-teched tumble bouncing with a surface, the attacker has 25 frames to hit the target with a move that:
 
-* Doesn't causes tumble
+* Doesn't cause tumble
 * Launches opponent on a non-positive vertical direction (pure horizontal knockback or spikes)
 
 This can be used 3 times in a row, the target will be forced to standard get up and cannot use other get up options
