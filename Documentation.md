@@ -66,6 +66,34 @@ Some examples of these cases:
 * Spikes that deal less or equal than 80 KB
 * Moves with angle 0 or 180 degrees
 
+### DI
+DI or Directional Influence is used to change the launch angle before being launched, it uses the angle the control stick is held at the last frame of hitlag
+
+*In-game param: fighter_param_common, name 282, value: 0.17*
+```
+Angles in radians
+launchAngle = moveAngle + (0.17 * Math.sin(stickAngle-moveAngle));
+
+Angles in degrees
+launchAngle = moveAngle + (9.74 * Math.sin(stickAngle-moveAngle));
+```
+
+### Vectoring
+Vectoring was changed in patch 1.0.4, since then vectoring is impossible with some vertical launch angles, however it's still present in the game
+
+Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI
+
+*In-game param: fighter_param_common, name 283, value: 1.095*
+
+*In-game param: fighter_param_common, name 284, value: 0.92*
+```
+Vectoring at the launch speed direction
+launchSpeed *= 1.095
+
+Vectoring at opposite direction
+launchSpeed *= 0.92
+```
+
 ### Gravity launch speed increase
 Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
 
@@ -121,32 +149,4 @@ After these calculations character position is calculated each frame
 ```
 horizontal_position += horizontalLaunchSpeed + horizontalCharacterSpeed
 vertical_position += verticalLaunchSpeed + verticalCharacterSpeed
-```
-
-### DI
-DI or Directional Influence is used to change the launch angle before being launched, it uses the angle the control stick is held at the last frame of hitlag
-
-*In-game param: fighter_param_common, name 282, value: 0.17*
-```
-Angles in radians
-launchAngle = 0.17 * Math.sin((stickAngle-moveAngle));
-
-Angles in degrees
-launchAngle = 9.74 * Math.sin((stickAngle-moveAngle));
-```
-
-### Vectoring
-Vectoring was changed in patch 1.0.4, since then vectoring is impossible with some vertical launch angles, however it's still present in the game
-
-Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI
-
-*In-game param: fighter_param_common, name 283, value: 1.095*
-
-*In-game param: fighter_param_common, name 284, value: 0.92*
-```
-Vectoring at the launch speed direction
-launchSpeed *= 1.095
-
-Vectoring at opposite direction
-launchSpeed *= 0.92
 ```
