@@ -40,13 +40,14 @@ hitstun = floor(knockback * 0.4) - 1
 ```
 
 ### Shield damage
-*In-game param: battle_object, group 0, name 11, value: 0.4*
+*In-game param: fighter_param_common, name 202, value: 1.19*
 ```
 shieldDamage = ((base_damage * attacker damage dealt multiplier) + move shield damage) * 1.19;
 ```
 
+
 ### Launch Speed
-*In-game param: fighter_param_common, name 202, value: 1.19*
+*In-game param: battle_object, group 0, name 21, value: 0.03*
 ```
 launchSpeed = knockback * 0.03;
 ```
