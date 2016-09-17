@@ -20,6 +20,9 @@ rage = 1 + ((percent - 35) * (1.15 - 1) / (150 - 35))
 
 ### Knockback
 On training mode: staleness = 1, rage = 1
+
+base_damage = Move base damage * smash charge multiplier * aura multiplier;
+damage = base_damage * attacker damage dealt multiplier * target damage received multiplier; 
 ```
 (((((((percent + damage * staleness) / 10 + (((percent + damage * staleness) * base_damage * (1 - (1 - staleness) * 0.3)) / 20)) * 1.4 * (200 / (weight + 100))) + 18) * (kbg / 100)) + bkb)) * (r * rage)
 ```
@@ -36,9 +39,14 @@ Real hitstun frames
 hitstun = floor(knockback * 0.4) - 1
 ```
 
+### Shield damage
+*In-game param: battle_object, group 0, name 11, value: 0.4*
+```
+shieldDamage = ((base_damage * attacker damage dealt multiplier) + move shield damage) * 1.19;
+```
 
 ### Launch Speed
-*In-game param: battle_object, group 0, name 21, value: 0.03*
+*In-game param: fighter_param_common, name 202, value: 1.19*
 ```
 launchSpeed = knockback * 0.03;
 ```
