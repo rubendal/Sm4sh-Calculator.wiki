@@ -21,8 +21,12 @@ rage = 1 + ((percent - 35) * (1.15 - 1) / (150 - 35))
 ### Knockback
 On training mode: staleness = 1, rage = 1
 
-base_damage = Move base damage * smash charge multiplier * aura multiplier;
-damage = base_damage * attacker damage dealt multiplier * target damage received multiplier; 
+base_damage = Move base damage * smash charge multiplier * aura multiplier
+
+damage = base_damage * attacker damage dealt multiplier * target damage received multiplier
+
+r = Knockback multiplier, 0.85 for crouch cancel, 1.2 for interrupted smash attack charge, 1 for anything else
+
 ```
 (((((((percent + damage * staleness) / 10 + (((percent + damage * staleness) * base_damage * (1 - (1 - staleness) * 0.3)) / 20)) * 1.4 * (200 / (weight + 100))) + 18) * (kbg / 100)) + bkb)) * (r * rage)
 ```
