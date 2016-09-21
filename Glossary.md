@@ -1,7 +1,7 @@
 | Term | Definition | Videos/Examples |
 | --- | --- | --- |
 | Character modifier | Change of attributes mid-game made by using specials such as Monado Arts, Deep Breathing and Limit Break | |
-| Stale-move negation | A damage multiplier that varies depending on the amount of times a move is in a 9 slot recently used moves queue | https://www.youtube.com/watch?v=Wis_25jQeew |
+| Stale-move negation | A damage multiplier that varies depending on the amount of times a move is in a 9 slot recently used moves queue | [Smash 4 Wii U - Stale-Move Negation (Staling) by Beefy Smash Doods](https://www.youtube.com/watch?v=Wis_25jQeew) |
 | Knockback | Can be seen as amount of force used to launch a character | |
 | BKB | Base KnockBack, minimum amount of knockback done regardless of damage and percent, affected by knockback modifiers | |
 | WBKB | Weight-Based KnockBack, it's a special flag that changes the knockback formula to use weight as a factor instead of damage and percentage, these moves will deal the same knockback regardless of damage and percentage, however it is affected by target modifiers, rage and special knockback multipliers like crouch cancel and charging smash when hit | |
