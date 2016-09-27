@@ -49,7 +49,7 @@ Use type:moveType to filter moves by move types, you can also use the previous c
 * counter : All moves that counter
 * commandgrab : All command grabs
 * unblockable : All moves that cannot be shielded (excluding grabs, throws and command grabs)
-* windbox : All moves that have windboxes/use water
+* windbox : All moves that have windboxes
 * multihit : Moves that have multiple hits
 * extrashielddamage : Moves that deal additional shield damage 
 * weightdependentthrow : Throws that are weight dependent
