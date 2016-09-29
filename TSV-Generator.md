@@ -37,8 +37,10 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 ### Move data
 
 * **move**: Move's name
-* **base_damage**: Move's base damage
-* **damage**: Damage dealt to the target after modifiers, smash charge and staleness
+* **move_base_damage**: Move's base damage
+* **charge_frames**: Amount of frames the move was charged
+* **base_damage**: Move's base damage with smash/special charge
+* **damage**: Damage dealt to the target after modifiers and staleness
 * **staleness**: Amount of times the move was on the staleness queue, the value -1 is used for ignored staleness
 * **staleness_multiplier**: Damage multiplier applied by staleness
 * **angle**: Move's angle
