@@ -10,7 +10,7 @@ _Maximum number of rows that can be made using the Calculate and store button is
 
 _However you can store more than 100,000 rows in a session and download them in a single file_
 
-An alert window should appear indicating this when attempting to generate a huge amount of calculations,  however you can store calculations and download them in a single file
+An alert window should appear indicating this when attempting to generate a huge amount of calculations, however you can store calculations and download them in a single file
 
 * Separate percentage iterations using smaller intervals
 * Apply knockback modifiers manually and generate 3 times
@@ -43,6 +43,8 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **damage**: Damage dealt to the target after modifiers and staleness
 * **staleness**: Amount of times the move was on the staleness queue, the value -1 is used for ignored staleness
 * **staleness_multiplier**: Damage multiplier applied by staleness
+* **aura**: Aura damage multiplier, this value is empty when attacker is not Lucario
+* **stock_difference**: Stock difference used, this value is empty when attacker is not Lucario
 * **angle**: Move's angle
 * **bkb**: Move's BKB
 * **kbg**: Move's KBG
@@ -63,7 +65,7 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **vertical_launch_speed**: Vertical launch speed
 
 ### Distance data
-*Note: These values show NaN with moves that have special angles (higher than 361)*
+*Note: These values are empty with moves that have special angles (higher than 361)*
 
 * **horizontal_distance**: Non-negative value of horizontal distance travelled while in hitstun
 * **vertical_distance**: Non-negative value of vertical distance travelled while in hitstun

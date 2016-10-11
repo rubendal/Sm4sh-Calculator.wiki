@@ -18,6 +18,19 @@ For percent between 35 and 150 use the formula
 rage = 1 + ((percent - 35) * (1.15 - 1) / (150 - 35))
 ```
 
+### Aura
+If Lucario's percent is <= 70
+```
+aura = (66 + ((17.0 / 35.0) * percent)) / 100
+```
+
+If Lucario's percent is higher than 70 and <= 190
+```
+aura = (100 + ((7.0 / 12.0) * (percent - 70))) / 100
+```
+
+After 190%, aura = 1.7
+
 ### Knockback
 On training mode: staleness = 1, rage = 1
 
@@ -64,6 +77,40 @@ launchSpeed = knockback * 0.03;
 When hitstun > 32 frames the target will enter tumble animation, note that in game non-floored value is used so KB = 80 which gives 32 hitstun frames will not cause tumble
 
 As a result when an attack deals more than 80 KB the target will enter tumble
+
+### Aura mechanic
+Aura is a unique mechanic for Lucario in which all of his moves damage is affected by it
+
+This mechanic uses two multipliers one (obtained with the formula above) is affected by Lucario's percent, the other one is affected by if the game is singles or doubles and Lucario's stock difference
+```
+damage = base_damage * f(aura_multiplier * aura_stock_difference_multiplier)
+f() is a function to determine minimum and maximum aura multiplier
+Default minimum and maximum aura are 0.6 and 1.7
+```
+
+When stock difference is 0, aura_stock_difference_multiplier = 1 in singles and doubles
+
+In singles [(Data by @KuroganeHammer, @A2E_smash and @Rmenaut )](https://twitter.com/KuroganeHammer/status/784017200721965057)
+| Stock difference | Multiplier | Minimum aura | Maximum aura |
+| --- | --- | --- | --- |
+| +2 | 0.8 | --- | 1.36 |
+| +1 | 0.8888 | --- | 1.51 |
+| -1 | 1.142 | 0.753 | 1.8 |
+| -2 | 1.3333 | 0.88 | 1.8 |
+
+In doubles [(Data from @KuroganeHammer)](https://twitter.com/KuroganeHammer/status/784372918331383808)
+| Stock difference | Multiplier | Minimum aura | Maximum aura |
+| --- | --- | --- | --- |
+| +2 | 0.6333 | --- | 1.076 |
+| +1 | 0.8 | --- | 1.36 |
+| -1 | 1.3333 | 0.88 | 1.8 |
+| -2 | 2 | 1.32 | 1.8 |
+
+The f() function checks if the result from aura_multiplier * aura_stock_difference_multiplier is between the minimum and maximum multipliers based on the game mode and the stock difference, if they are it uses that value
+
+If aura_multiplier * aura_stock_difference_multiplier < minimum aura then it returns the minimum aura multiplier
+
+If aura_multiplier * aura_stock_difference_multiplier > maximum aura then it returns the maximum aura multiplier
 
 
 ### Jab lock
