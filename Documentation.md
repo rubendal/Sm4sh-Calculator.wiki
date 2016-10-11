@@ -91,6 +91,7 @@ Default minimum and maximum aura are 0.6 and 1.7
 When stock difference is 0, aura_stock_difference_multiplier = 1 in singles and doubles
 
 In singles [(Data by @KuroganeHammer, @A2E_smash and @Rmenaut )](https://twitter.com/KuroganeHammer/status/784017200721965057)
+
 | Stock difference | Multiplier | Minimum aura | Maximum aura |
 | --- | --- | --- | --- |
 | +2 | 0.8 | --- | 1.36 |
@@ -99,6 +100,7 @@ In singles [(Data by @KuroganeHammer, @A2E_smash and @Rmenaut )](https://twitter
 | -2 | 1.3333 | 0.88 | 1.8 |
 
 In doubles [(Data from @KuroganeHammer)](https://twitter.com/KuroganeHammer/status/784372918331383808)
+
 | Stock difference | Multiplier | Minimum aura | Maximum aura |
 | --- | --- | --- | --- |
 | +2 | 0.6333 | --- | 1.076 |
