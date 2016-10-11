@@ -59,14 +59,14 @@ hitstun = floor(knockback * 0.4) - 1
 ### Shield damage
 *In-game param: fighter_param_common, name 202, value: 1.19*
 ```
-shieldDamage = ((base_damage * attacker damage dealt multiplier) + move shield damage) * 1.19;
+shieldDamage = ((base_damage * attacker damage dealt multiplier) + move shield damage) * 1.19
 ```
 
 
 ### Launch Speed
 *In-game param: battle_object, group 0, name 21, value: 0.03*
 ```
-launchSpeed = knockback * 0.03;
+launchSpeed = knockback * 0.03
 ```
 
 ## Mechanics
@@ -136,10 +136,10 @@ DI or Directional Influence is used to change the launch angle before being laun
 *In-game param: fighter_param_common, name 282, value: 0.17*
 ```
 Angles in radians
-launchAngle = moveAngle + (0.17 * sin(stickAngle-moveAngle));
+launchAngle = moveAngle + (0.17 * sin(stickAngle-moveAngle))
 
 Angles in degrees
-launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle));
+launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle))
 ```
 
 ### Vectoring
@@ -198,7 +198,7 @@ verticalLaunchSpeed -= 0.051 * sin(launchAngle)
 
 Gravity and fall speed are added if character is in the air, it uses the following formula
 ```
-verticalCharacterSpeed -= gravity;
+verticalCharacterSpeed -= gravity
 verticalCharacterSpeed = Max(verticalCharacterSpeed, -fall_speed)
 ```
 
