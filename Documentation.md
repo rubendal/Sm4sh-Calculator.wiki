@@ -83,12 +83,12 @@ Aura is a unique mechanic for Lucario in which all of his moves damage is affect
 
 This mechanic uses two multipliers one (obtained with the formula above) is affected by Lucario's percent, the other one is affected by if the game is singles or doubles and Lucario's stock difference
 ```
-damage = base_damage * f(aura_multiplier * aura_stock_difference_multiplier)
-f() is a function to determine minimum and maximum aura multiplier
+damage = base_damage * f(auraMultiplier * auraStockDifferenceMultiplier)
+f() is a function to determine if the auraMultiplier * auraStockDifferenceMultiplier value is used or if the minimum/maximum aura multipliers are used
 Default minimum and maximum aura are 0.6 and 1.7
 ```
 
-When stock difference is 0, aura_stock_difference_multiplier = 1 in singles and doubles
+When stock difference is 0, auraStockDifferenceMultiplier = 1 in singles and doubles
 
 In singles [(Data by @KuroganeHammer, @A2E_smash and @Rmenaut )](https://twitter.com/KuroganeHammer/status/784017200721965057)
 
@@ -108,11 +108,13 @@ In doubles [(Data from @KuroganeHammer)](https://twitter.com/KuroganeHammer/stat
 | -1 | 1.3333 | 0.88 | 1.8 |
 | -2 | 2 | 1.32 | 1.8 |
 
-The f() function checks if the result from aura_multiplier * aura_stock_difference_multiplier is between the minimum and maximum multipliers based on the game mode and the stock difference, if they are it uses that value
+The f() function checks if the result from auraMultiplier * auraStockDifferenceMultiplier is between the minimum and maximum multipliers based on the game mode and the stock difference
 
-If aura_multiplier * aura_stock_difference_multiplier < minimum aura then it returns the minimum aura multiplier
-
-If aura_multiplier * aura_stock_difference_multiplier > maximum aura then it returns the maximum aura multiplier
+```
+If minimum aura <= auraMultiplier * auraStockDifferenceMultiplier <= maximum aura, then it returns auraMultiplier * auraStockDifferenceMultiplier
+If auraMultiplier * auraStockDifferenceMultiplier < minimum aura then it returns the minimum aura multiplier
+If auraMultiplier * auraStockDifferenceMultiplier > maximum aura then it returns the maximum aura multiplier
+```
 
 
 ### Jab lock
