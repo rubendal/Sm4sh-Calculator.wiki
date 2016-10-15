@@ -28,6 +28,7 @@ The name filter can be used for multiple name conditions or filter by move type 
 * A & B : Gives all moves that include in their name A and B
 * A ,-B : Gives all moves that include in their name A and not B
 * "A" : Gives all moves that exactly match the name A
+* A + B : Joins all results from A and B
 
 ### Filter by character
 
@@ -57,6 +58,44 @@ Use type:moveType to filter moves by move types, you can also use the previous c
 * ryutrue : Ryu True specials
 * limitbreak : Cloud Limit Break specials
 
+## Special filters
+
+This filters are used to abbreviate character names and fast searching of moves, combos and characters
+
+### Move based filters
+* instapin
+* fiyur
+* knee
+* lemons
+* nine
+
+### Combo based filters
+* toot toot
+* hoo hah
+* koo pah
+* monado purge
+* checkmate
+* beep boop
+
+### Character abbreviations
+_Abbreviations must use **character:** filter prefix_
+* zss
+* g&w
+* rosalina
+* ddd (King Dedede)
+* dh (Duck Hunt)
+* puff
+* wft (Wii Fit Trainer)
+* alph
+* and more...
+
+### Character based filters
+_These are character filters and do not use the **character:** filter prefix, can include more than one character_
+* 5.99
+* dlc
+* i'm really feeling it
+* and more...
+
 ## Advanced name filter examples
 
 * ftilt & up
@@ -67,3 +106,5 @@ Use type:moveType to filter moves by move types, you can also use the previous c
 * type:special & type:extrashielddamage (All specials with additional shield damage)
 * arm,-character:r.o.b (All moves that have arm in their name excluding R.O.B moves)
 * punch & type:unblockable (All moves that have punch in their name and are unblockable)
+* character:zss & uair + character:zss & boost kick (ZSS uair and Boost Kick)
+* character:diddy kong,-uair & type:aerial + character:mario & type:special (Diddy Kong's aerials except Uair and Mario's special moves)
