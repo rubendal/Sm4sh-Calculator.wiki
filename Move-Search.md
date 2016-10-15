@@ -76,6 +76,7 @@ This filters are used to abbreviate character names and fast searching of moves,
 * monado purge
 * checkmate
 * beep boop
+* ding dong
 
 ### Character abbreviations
 _Abbreviations must use **character:** filter prefix_
