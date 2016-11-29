@@ -147,18 +147,13 @@ Vectoring was changed in patch 1.0.4, since then vectoring is impossible with so
 
 Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI
 
+Launch angles (after DI angle change) between 65°-115° and 245°-295° cannot be vectored
+
 *In-game param: fighter_param_common, name 283, value: 1.095*
 
 *In-game param: fighter_param_common, name 284, value: 0.92*
 ```
-Vectoring at the launch speed direction
-launchSpeed *= 1.095
-
-Vectoring at opposite direction
-launchSpeed *= 0.92
-
-No vectoring
-launchSpeed *= 1
+vectoring_multiplier = 0.92 + (180 * abs(cos((angle - launch_angle)/2))) * ((1.095 - 0.92) / (180))
 ```
 
 ### Gravity launch speed increase
@@ -216,4 +211,36 @@ After these calculations character position is calculated each frame
 ```
 horizontal_position += horizontalLaunchSpeed + horizontalCharacterSpeed
 vertical_position += verticalLaunchSpeed + verticalCharacterSpeed
+```
+
+### Hitstun cancelling
+Unlike Brawl's hitstun cancelling there are four parameters that determine the hitstun cancelling frame, two for aerials and two for airdodges
+
+The first parameter determines the first possible frame you can hitstun cancel, for aerials it is 45 and for airdodges 40, in-game the airdodge would come out on frame 41 and the aerial on frame 46
+
+*In-game param: fighter_param_common, name 254, value: 45*
+
+*In-game param: fighter_param_common, name 256, value: 40*
+
+The second parameter determines the maximum launch speed the character has to be able to hitstun cancel, which is 2 for aerials and 2.5 for airdodges
+
+*In-game param: fighter_param_common, name 255, value: 2*
+
+*In-game param: fighter_param_common, name 257, value: 2.5*
+
+If these two conditions are true then you can hitstun cancel
+
+To calculate it you must use the horizontal and vertical launch speed calculations per frame with their decay and get the total launch speed using the following formula
+```
+launchSpeed = sqrt(pow(horizontalLaunchSpeed, 2) + pow(verticalLaunchSpeed, 2))
+```
+
+If launch speed is less or equal than 2.5 for airdodges or 2 for aerials then you can obtain the frame you can hitstun cancel with the next operations
+
+```
+For airdodges
+max(currentFrame + 1, 41)
+
+For aerials
+max(currentFrame + 1, 46)
 ```
