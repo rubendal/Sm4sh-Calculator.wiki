@@ -230,8 +230,12 @@ The second parameter determines the maximum launch speed the character needs to 
 
 If these two conditions are true then you can hitstun cancel
 
-To calculate it you must use the horizontal and vertical launch speed calculations per frame with their decay and get the total launch speed using the following formula
+To calculate it you must use the horizontal and vertical launch speed calculations per frame, a counter for the current frame and the total launch speed using the following formula
 ```
+//Per frame
+currentFrame += 1
+horizontalLaunchSpeed -=  0.051 * cos(launchAngle)
+verticalLaunchSpeed -= 0.051 * sin(launchAngle)
 launchSpeed = sqrt(pow(horizontalLaunchSpeed, 2) + pow(verticalLaunchSpeed, 2))
 ```
 
