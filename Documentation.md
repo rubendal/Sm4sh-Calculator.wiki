@@ -153,7 +153,7 @@ Launch angles (after DI angle change) between 65°-115° and 245°-295° cannot 
 
 *In-game param: fighter_param_common, name 284, value: 0.92*
 ```
-vectoring_multiplier = 0.92 + (180 * abs(cos((angle - launch_angle)/2))) * ((1.095 - 0.92) / (180))
+vectoring_multiplier = 0.92 + (180 * abs(cos((stickAngle - launchAngle)/2))) * ((1.095 - 0.92) / (180))
 ```
 
 ### Gravity launch speed increase
@@ -214,7 +214,7 @@ vertical_position += verticalLaunchSpeed + verticalCharacterSpeed
 ```
 
 ### Hitstun cancelling
-Unlike Brawl's hitstun cancelling there are four parameters that determine the hitstun cancelling frame, two for aerials and two for airdodges
+Unlike Brawl's hitstun cancelling where there was a fixed frame you can attack or airdodge out of hitstun, there are four parameters that determine the hitstun cancelling frame in Smash 4, two for aerials and two for airdodges
 
 The first parameter determines the first possible frame you can hitstun cancel, for aerials it is 45 and for airdodges 40, in-game the airdodge would come out on frame 41 and the aerial on frame 46
 
@@ -222,7 +222,7 @@ The first parameter determines the first possible frame you can hitstun cancel, 
 
 *In-game param: fighter_param_common, name 256, value: 40*
 
-The second parameter determines the maximum launch speed the character has to be able to hitstun cancel, which is 2 for aerials and 2.5 for airdodges
+The second parameter determines the maximum launch speed the character needs to have to be able to hitstun cancel, which is 2 for aerials and 2.5 for airdodges
 
 *In-game param: fighter_param_common, name 255, value: 2*
 
