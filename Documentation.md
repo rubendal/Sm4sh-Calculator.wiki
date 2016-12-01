@@ -145,15 +145,21 @@ launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle))
 ### Vectoring
 Vectoring was changed in patch 1.0.4, since then vectoring is impossible with some vertical launch angles, however it's still present in the game
 
-Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI
+Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI, however it uses the minimum multiplier when holding at a negative vertical angle while using the maximum multiplier when holding at a positive vertical angle
 
 Launch angles (after DI angle change) between 65°-115° and 245°-295° cannot be vectored
+
+Also the attack must cause tumble to use the vectoring multiplier, if not it is 1
 
 *In-game param: fighter_param_common, name 283, value: 1.095*
 
 *In-game param: fighter_param_common, name 284, value: 0.92*
 ```
-vectoring_multiplier = 0.92 + (180 * abs(cos((stickAngle - launchAngle)/2))) * ((1.095 - 0.92) / (180))
+Between 0 and 180
+1 + ((1.095 - 1) * sin(angle))
+
+Between 180 and 360
+1 - ((1 - 0.92) * sin(angle))
 ```
 
 ### Gravity launch speed increase
