@@ -159,7 +159,7 @@ Between 0 and 180
 1 + ((1.095 - 1) * sin(angle))
 
 Between 180 and 360
-1 - ((1 - 0.92) * sin(angle))
+1 + ((1 - 0.92) * sin(angle))
 ```
 
 ### Gravity launch speed increase
