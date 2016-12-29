@@ -29,7 +29,7 @@ When finished put your CSS files in a folder in the css directory named as your 
 ### Create a pull request or send me the files
 If you have a Github account you can easily create a pull-request for me to check your files and merge it
 
-Be aware that your pull-request will be denied if:
+Be aware that your pull request will be denied if:
 
 * You edited anything else, including the current CSS files
 * You deleted another person's themes or the default ones
