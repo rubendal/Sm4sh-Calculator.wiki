@@ -27,7 +27,7 @@ Even if this is a tutorial I don't need to explain how to make/edit a CSS file, 
 When finished put your CSS files in a folder in the css directory named as your theme and add a new element in the JSON file that includes the name of your theme, the main CSS file path and if you made additional stylesheets for different screensizes you can set them using the style(2-4) and media(2-4) values
 
 ### Create a pull request or send me the files
-If you have a Github account you can easily create a pull-request for me to check your files and merge it
+If you have a Github account you can easily create a pull request for me to check your files and merge it
 
 Be aware that your pull request will be denied if:
 
