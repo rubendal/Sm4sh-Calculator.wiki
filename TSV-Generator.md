@@ -56,6 +56,7 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **kb**: Knockback calculated
 * **kb_x**: Horizontal component of kb
 * **kb_y**:  Vertical component of kb
+* **di_lsi_angle**: Angle the target DI/LSI
 * **launch_angle**: Angle the target was launched affected by DI
 * **hitstun**: Amount of frames the target is in hitstun
 * **tumble**: true if target enters tumble, false if not
