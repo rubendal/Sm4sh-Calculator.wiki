@@ -12,7 +12,7 @@
 | Hitstun cancel | In special cases an airdodge or aerial can cancel hitstun allowing momentum to be changed with directional inputs | |
 | Tumble | Special animation characters enter after being hit with a knockback higher than 80, being footstooled or being pushed off from the ledge or a platform | |
 | Launch speed | After hitlag the character will move these amounts of units per frame, each frame it is reduced by 0.051 units | |
-| Vectoring | A mechanic introduced in Smash 4, decreases launch speed when holding the control stick at the opposite direction the character is launched and increases launch speed when holding the control stick at the same direction, it is only applied when the launch angle is less than ~63° | |
+| LSI | A mechanic introduced in Smash 4, known previously as Vectoring, like DI it is based on the stick direction held on the last frame of hitlag and the attack must cause tumble to be used, holding the stick upwards increases launch speed up to 9.5% while holding the stick downwards will decrease it up to 8%, on patch 1.0.4 launch angles between 65°-115° or 245°-295° will not use LSI | |
 | Gravity | Acceleration for fall speed, applied each frame. This attribute affects vertical launch speed when it causes tumble with the formula 5 * (gravity - 0.075) | |
 | Fall speed | Character maximum value in which its vertical position decreases per frame | |
 | Traction | Deacceleration of horizontal speed when a character stops after walking/running or slides after being hit or uses a special | |

@@ -131,7 +131,7 @@ Some examples of these cases:
 * Moves with angle 0 or 180 degrees
 
 ### DI
-DI or Directional Influence is used to change the launch angle before being launched, it uses the angle the control stick is held at the last frame of hitlag
+DI or Directional Influence is used to change the launch angle before being launched, it uses the angle the control stick is held at the last frame of hitlag and requires the attack to cause tumble
 
 *In-game param: fighter_param_common, name 282, value: 0.17*
 ```
@@ -142,14 +142,14 @@ Angles in degrees
 launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle))
 ```
 
-### Vectoring
-Vectoring was changed in patch 1.0.4, since then vectoring is impossible with some vertical launch angles, however it's still present in the game
+### LSI
+LSI or Launch Speed Influence is used to increase or decrease the initial launch speed, like DI it uses the angle the control stick is held at the last frame of hitlag and requires the attack to cause tumble. Previously it was known as Vectoring.
 
-Vectoring is a launch speed multiplier, affects both horizontal and vertical launch speeds depending on the angle the control stick is held at the last frame of hitlag like DI, however it uses the minimum multiplier when holding at a negative vertical angle while using the maximum multiplier when holding at a positive vertical angle
+It was changed in patch 1.0.4 and makes certain angles impossible to LSI 
 
-Launch angles (after DI angle change) between 65°-115° and 245°-295° cannot be vectored
+It affects both horizontal and vertical launch speeds however it uses the different multipliers when holding upwards or downwards
 
-Also the attack must cause tumble to use the vectoring multiplier, if not it is 1
+Launch angles (after DI angle change) between 65°-115° and 245°-295° cannot be LSI'd
 
 *In-game param: fighter_param_common, name 283, value: 1.095*
 
@@ -185,8 +185,8 @@ When hit, the target enters hitlag and makes character speed = 0, during hitstun
 
 Launch speed is calculated with the launch speed formula using the horizontal and vertical component of knockback
 ```
-horizontalLaunchSpeed = (knockback * cos(launchAngle) * 0.03) * vectoring
-verticalLaunchSpeed = (((knockback * sin(launchAngle)) * 0.03) + gravitylaunchspeed) * vectoring
+horizontalLaunchSpeed = (knockback * cos(launchAngle) * 0.03) * LSI
+verticalLaunchSpeed = (((knockback * sin(launchAngle)) * 0.03) + gravitylaunchspeed) * LSI
 ```
 
 Launch speed decreases each frame using a decay value until speed equals 0 or the character enters an input out of hitstun
