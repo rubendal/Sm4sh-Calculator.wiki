@@ -46,8 +46,9 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **aura**: Aura damage multiplier, this value is empty when attacker is not Lucario
 * **stock_difference**: Stock difference used, this value is empty when attacker is not Lucario
 * **angle**: Move's angle
-* **bkb**: Move's BKB
+* **bkb**: Move's BKB/WBKB
 * **kbg**: Move's KBG
+* **is_wbkb**: True if move uses WBKB, false if it uses BKB
 
 ### Knockback data
 
@@ -62,6 +63,8 @@ As the app name implies the generated file is a .tsv file (tab separated values)
 * **tumble**: true if target enters tumble, false if not
 * **can_jab_lock**: true if the target can be jab locked, false if not
 * **lsi_multiplier**: Multiplier caused by LSI
+* **hit_frame**: Earliest frame the move hitbox is active, if it doesn't have one (like throws) it is set to 1
+* **faf**: Move's FAF, if it doesn't have one it is set to 0
 * **horizontal_launch_speed**: Horizontal launch speed
 * **vertical_launch_speed**: Vertical launch speed
 
