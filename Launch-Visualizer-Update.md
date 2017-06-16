@@ -31,4 +31,4 @@ At the cost of reduced decimal precision the speed has been improved to less ~0.
 
 ### Bug reports
 
-I tested this through the week to find any bugs I found and I'm sure it has less than the previous version, however if it shows weird stuff please send me a DM or tweet me with your error, please try to send the link found on share to make it easier to replicate the error and try to fix it. 
+If it shows weird stuff please send me a DM or tweet me with your error, please try to send the link found on share to make it easier to replicate the error and try to fix it. 
