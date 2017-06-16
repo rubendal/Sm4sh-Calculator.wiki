@@ -1,5 +1,3 @@
-### New launch visualizer update
-
 As some may know I removed the previous launch detection code and added a new one based on some math I did, the previous code used math to determine if the next frame position was inside a stage for surface collision and intersecting two lines when falling for platforms.
 
 However this code was not functional for stages that weren't closed or if they were a line (like walk-offs or stages like Castle Siege) so I decided to work it from scratch
