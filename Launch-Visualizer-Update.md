@@ -23,7 +23,7 @@ Stage data stored in the calculator has been updated with legal omega stages + l
 
 ### KO calculator
 
-Because of this heavy update for distance calculation the KO calculator was affected, the increased precision of collision detection and distance calculation made percentage calculation at least 8x slower.
+Because of this heavy update for distance calculation the KO calculator was affected, the increased precision of collision detection and distance calculation made percentage calculation 1.5 sec slower.
 This made KO percent calculation take around 2 seconds and for best DI ~6 min **while using previous settings**.
 
-At the cost of reduced decimal precision the speed has been improved to less than a second for KO percent and ~2 min to improve calculation time.
+At the cost of reduced decimal precision the speed has been improved to less ~0.3 sec for KO percent calculation and ~2 min for best DI percentage calculation to improve calculation time.
