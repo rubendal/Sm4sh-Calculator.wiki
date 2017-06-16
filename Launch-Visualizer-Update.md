@@ -27,3 +27,7 @@ Because of this heavy update for distance calculation the KO calculator was affe
 This made KO percent calculation take around 2 seconds and for best DI ~6 min **while using previous settings**.
 
 At the cost of reduced decimal precision the speed has been improved to less ~0.3 sec for KO percent calculation and ~2 min for best DI percentage calculation to improve calculation time.
+
+### Bug reports
+
+I tested this through the week to find any bugs I found and I'm sure it has less than the previous version, however if it shows weird stuff please send me a DM or tweet me with your error, please try to send the link found on share to make it easier to replicate the error and try to fix it. 
