@@ -19,6 +19,9 @@ rage = 1 + ((percent - 35) * (1.15 - 1) / (150 - 35))
 ```
 
 ### Aura
+
+For equal stocks:
+
 If Lucario's percent is <= 70
 ```
 aura = (66 + ((17.0 / 35.0) * percent)) / 100
@@ -30,6 +33,8 @@ aura = (100 + ((7.0 / 12.0) * (percent - 70))) / 100
 ```
 
 After 190%, aura = 1.7
+
+For stock difference [read this](https://docs.google.com/document/d/1EJv_tsdvR8pF4OY5BM9duHh-4J7vU76HbwfGZCDuVZg/edit)
 
 ### Knockback
 On training mode: staleness = 1, rage = 1
@@ -55,6 +60,10 @@ Real hitstun frames
 ```
 hitstun = floor(knockback * 0.4) - 1
 ```
+
+Add +1 if the attack causes tumble but not cause reeling effect
+
+Add +1 if hit with an electric attack
 
 ### Shield damage
 *In-game param: fighter_param_common, name 202, value: 1.19*
@@ -121,7 +130,7 @@ If auraMultiplier * auraStockDifferenceMultiplier > maximum aura then it returns
 Jab lock mechanic: During non-teched tumble bouncing with a surface, the attacker has 25 frames to hit the target with a move that:
 
 * Doesn't cause tumble
-* Launches opponent on a non-positive vertical direction (pure horizontal knockback or spikes)
+* Launches opponent on a non-positive vertical direction (pure horizontal knockback or spikes) on flat ground
 
 This can be used 3 times in a row, the target will be forced to standard get up and cannot use other get up options
 
@@ -149,7 +158,7 @@ It was changed in patch 1.0.4 and makes certain angles impossible to LSI
 
 It affects both horizontal and vertical launch speeds however it uses the different multipliers when holding upwards or downwards
 
-Launch angles (after DI angle change) between 65°-115° and 245°-295° cannot be LSI'd
+Launch angles (after DI angle change and gravity boost) between 65°-115° and 245°-295° cannot be LSI'd
 
 *In-game param: fighter_param_common, name 283, value: 1.095*
 
@@ -162,7 +171,7 @@ Between 180 and 360
 1 + ((1 - 0.92) * sin(angle))
 ```
 
-### Gravity launch speed increase
+### Gravity launch speed boost
 Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
 
 *In-game param: fighter_param_common, name 280, value: 0.075*
@@ -172,7 +181,7 @@ Vertical knockback is affected by gravity if the target enters tumble, the formu
 verticalLaunchSpeed += 5 * (gravity - 0.075)
 ```
 
-Since the formula increases launch speed directly instead of knockback, hitstun isn't affected
+Since the formula increases launch speed directly instead of knockback, hitstun isn't affected. It affects launch angle though so LSI can be affected
 
 ### Knockback, speed and distance launched
 Knockback can be seen as a force vector that launches the target, the higher the knockback the speed the target is launched is faster and the distance travelled increases
@@ -253,4 +262,14 @@ max(currentFrame + 1, 41)
 
 For aerials
 max(currentFrame + 1, 46)
+```
+
+Electric attacks add one additional frame to the first possible frame
+
+```
+For airdodges
+max(currentFrame + 1, 42)
+
+For aerials
+max(currentFrame + 1, 47)
 ```
