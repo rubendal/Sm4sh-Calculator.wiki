@@ -151,6 +151,16 @@ Angles in degrees
 launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle))
 ```
 
+### Gravity launch speed boost (Gravity boost)
+Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
+
+*In-game param: fighter_param_common, name 280, value: 0.075*
+
+*In-game param: fighter_param_common, name 281, value: 5*
+```
+gravityBoost = 5 * (gravity - 0.075)
+```
+
 ### LSI
 LSI or Launch Speed Influence is used to increase or decrease the initial launch speed, like DI it uses the angle the control stick is held at the last frame of hitlag and requires the attack to cause tumble. Previously it was known as Vectoring.
 
@@ -171,16 +181,6 @@ Between 180 and 360
 1 + ((1 - 0.92) * sin(angle))
 ```
 
-### Gravity launch speed boost
-Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
-
-*In-game param: fighter_param_common, name 280, value: 0.075*
-
-*In-game param: fighter_param_common, name 281, value: 5*
-```
-verticalLaunchSpeed += 5 * (gravity - 0.075)
-```
-
 Since the formula increases launch speed directly instead of knockback, hitstun isn't affected. It affects launch angle though so LSI can be affected
 
 ### Knockback, speed and distance launched
@@ -195,7 +195,7 @@ When hit, the target enters hitlag and makes character speed = 0, during hitstun
 Launch speed is calculated with the launch speed formula using the horizontal and vertical component of knockback
 ```
 horizontalLaunchSpeed = (knockback * cos(launchAngle) * 0.03) * LSI
-verticalLaunchSpeed = (((knockback * sin(launchAngle)) * 0.03) + gravitylaunchspeed) * LSI
+verticalLaunchSpeed = ((((knockback * sin(launchAngle)) * 0.03)) * LSI) + gravityBoost
 ```
 
 Launch speed decreases each frame using a decay value until speed equals 0 or the character enters an input out of hitstun
