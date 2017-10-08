@@ -10,3 +10,4 @@ The wiki is to solve doubts regarding some terms used and documenting research a
 * [Documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/Documentation)
 * [Move Search](https://github.com/rubendal/Sm4sh-Calculator/wiki/Move-Search)
 * [TSV Generator](https://github.com/rubendal/Sm4sh-Calculator/wiki/TSV-Generator)
+* [Reading Scripts](https://github.com/rubendal/Sm4sh-Calculator/wiki/Reading-Scripts)
