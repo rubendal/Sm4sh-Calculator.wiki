@@ -82,7 +82,7 @@ Asynchronous_Timer(Frames=10)
 Bit_Variable_Set(Variable=0x21000013)
 ```
 
-`Bit_Variable_Set` is an event which activates a bit flag on game memory, which is used for a lot of stuff, they can indicate autocancel frames for aerials, IASA frames for jabs and some specials and fsmashes or other stuff
+`Bit_Variable_Set` is an event which activates a bit flag on game memory, which is used for a lot of stuff, they can indicate autocancel frames for aerials, IASA frames for jabs and some specials and fsmashes or other stuff. `Bit_Variable_Clear` is used to remove it
 
 ```Script_End()```
 
