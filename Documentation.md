@@ -71,6 +71,41 @@ Add +1 if hit with an electric attack
 shieldDamage = ((base_damage * attacker damage dealt multiplier) + move shield damage) * 1.19
 ```
 
+### Shield stun
+In-game, last frame is actionable on powershield or OoS
+```
+shieldStun = floor((Damage * 0.58 * ProjectileMult * PowershieldMult) + 3)
+```
+
+Real frames
+```
+shieldStun = floor((Damage * 0.58 * ProjectileMult * PowershieldMult) + 3) - 1
+```
+
+ProjectileMult = 0.5 if attack is a projectile, 1 otherwise
+
+PowershieldMult = 0.66 if attack was powershielded, 1 otherwise
+
+### Shield pushback
+```
+pushback = max(((damage * 0.58 * projectileMult * powershieldMult) + 4) * 0.09 * powershieldMult2, 1.3)
+```
+
+ProjectileMult = 0.5 if attack is a projectile, 1 otherwise
+
+PowershieldMult = 0.66 if attack was powershielded, 1 otherwise
+
+PowershieldMult2 = 0.15 if attack was powershielded, 1 otherwise
+
+Value is capped to 1.3
+
+### Attacker shield pushback
+```
+pushback = (damage * 0.04) + 0.025
+```
+
+On projectiles this is 0, doesn't have a cap like opponent shield pushback and isn't affected by powershield
+
 
 ### Launch Speed
 *In-game param: battle_object, group 0, name 21, value: 0.03*

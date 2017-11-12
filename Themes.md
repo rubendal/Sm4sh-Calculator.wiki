@@ -13,6 +13,7 @@ themes.json is the file that contains the list of themes, this file will be need
 
 * name : Name of the theme
 * main : Main CSS file path (from the home directory, must start with 'css/' )
+* visualSettings : Visualizer and DI stick colors
 
 Optional values
 
