@@ -91,6 +91,7 @@ Wiimotes reach both -1/1 values on diagonal DI since they are limited to those v
 
 This makes analog sticks unable to use those position combinations which could affect survivability, but that's not all, controllers also have different stick gates which can affect this as well, if the stick gate is smaller then stick positions will be more limited (which could be the case for GC controllers) and not using higher values would limit both DI and LSI
 
+This makes Wiimotes being able to DI and LSI certain moves way better than analog sticks however when DI isn't required to be **completely** diagonal analog sticks can work better, still analog sticks vary between themselves (3DS, Nunchuck, Pro controller, Classic controller and GameCube controller) and from tests done GC controllers could have more limits on stick positions than the other ones
 
 
 ### DI/LSI MSC script_885 (with comments)
