@@ -79,7 +79,7 @@ The black circle represents a controller stick gate, stick cannot go to points o
 
 Meanwhile digital inputs can only have 9 different combination of values, shown as the red dots on the following visualization
 
-[[img/digital-input.png]]
+[[img/stick-digital-input.png]]
 
 ## Controller variance on DI/LSI
 
