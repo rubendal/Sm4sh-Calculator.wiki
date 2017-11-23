@@ -92,6 +92,7 @@ Wiimotes reach both -1/1 values on diagonal DI since they are limited to those v
 This makes analog sticks unable to use those position combinations which could affect survivability, but that's not all, controllers also have different stick gates which can affect this as well, if the stick gate is smaller then stick positions will be more limited (which could be the case for GC controllers) and not using higher values would limit both DI and LSI
 
 
+
 ### DI/LSI MSC script_885 (with comments)
 ```
         begin 0x0, 0x11
