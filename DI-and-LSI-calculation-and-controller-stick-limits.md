@@ -311,23 +311,23 @@ loc_284:
         multf. 
         floatVarSet 0x0, 0x5 # Launch speed * LSI
 
-loc_291: # Variable set?
-        pushVar. 0x0, 0x5
-        pushInt. 0x4
-        pushVar. 0x0, 0x7
-        sys. 0x2, 0xa
-        multf. 
+loc_291: # Variable set
+        pushVar. 0x0, 0x5 # Launch speed * LSI
+        pushInt. 0x4 
+        pushVar. 0x0, 0x7 # New angle
+        sys. 0x2, 0xa # cos(angle)
+        multf. # cos(angle) * Launch speed * LSI
         floatVarSet 0x0, 0xf
-        pushVar. 0x0, 0x5
-        pushInt. 0x5
-        pushVar. 0x0, 0x7
-        sys. 0x2, 0xa
-        multf. 
+        pushVar. 0x0, 0x5 # Launch speed * LSI
+        pushInt. 0x5 
+        pushVar. 0x0, 0x7 # New angle
+        sys. 0x2, 0xa # sin(angle) 
+        multf. # sin(angle) * Launch speed * LSI
         floatVarSet 0x0, 0x10
         pushInt. 0xd
         pushVar. 0x0, 0xf
         pushVar. 0x0, 0x10
-        sys 0x3, 0x10
+        sys 0x3, 0x10 # Set launch speed X and Y variables
 
 loc_2CB:
         end 
