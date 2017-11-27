@@ -231,8 +231,8 @@ loc_18E:
         pushVar. 0x0, 0xa
         pushInt. 0x42b40000 #90
         pushVar. 0x0, 0xb
-        subf. # 90 - 25
-        floatNotEqual.  # abs(degrees) <= 25
+        subf. # 90 - 25 = 65
+        floatNotEqual.  # abs(degrees) <= 65
         ifNot loc_1C3
         pushVar. 0x0, 0xa
         pushInt. 0x42b40000 # 90
