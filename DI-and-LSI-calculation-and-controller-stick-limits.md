@@ -1,5 +1,3 @@
-### Note: current calculator version doesn't use these operations, they will be added on a future update since some functionality is affected like best DI calculation on KO calculator
-
 ## Introduction
 
 DI and LSI was thought to work based on stick angle and the opponent's launch angle, however based on recent research on MSC it was found that it uses stick values and opponent's launch speed to calculate the angle variation for DI and stick vertical position for LSI.
