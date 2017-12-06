@@ -174,20 +174,8 @@ Some examples of these cases:
 * Spikes that deal less or equal than 80 KB
 * Moves with angle 0 or 180 degrees
 
-### DI
-DI or Directional Influence is used to change the launch angle before being launched, it uses the angle the control stick is held at the last frame of hitlag and requires the attack to cause tumble
-
-*In-game param: fighter_param_common, name 282, value: 0.17*
-```
-Angles in radians
-launchAngle = moveAngle + (0.17 * sin(stickAngle-moveAngle))
-
-Angles in degrees
-launchAngle = moveAngle + (9.74 * sin(stickAngle-moveAngle))
-```
-
 ### Gravity launch speed boost (Gravity boost)
-Vertical knockback is affected by gravity if the target enters tumble, the formula increase vertical launch speed
+Vertical launch speed is affected by gravity if the target enters tumble, it doesn't affect hitstun
 
 *In-game param: fighter_param_common, name 280, value: 0.075*
 
@@ -196,27 +184,8 @@ Vertical knockback is affected by gravity if the target enters tumble, the formu
 gravityBoost = 5 * (gravity - 0.075)
 ```
 
-### LSI
-LSI or Launch Speed Influence is used to increase or decrease the initial launch speed, like DI it uses the angle the control stick is held at the last frame of hitlag and requires the attack to cause tumble. Previously it was known as Vectoring.
-
-It was changed in patch 1.0.4 and makes certain angles impossible to LSI 
-
-It affects both horizontal and vertical launch speeds however it uses the different multipliers when holding upwards or downwards
-
-Launch angles (after DI angle change and gravity boost) between 65°-115° and 245°-295° cannot be LSI'd
-
-*In-game param: fighter_param_common, name 283, value: 1.095*
-
-*In-game param: fighter_param_common, name 284, value: 0.92*
-```
-Between 0 and 180
-1 + ((1.095 - 1) * sin(angle))
-
-Between 180 and 360
-1 + ((1 - 0.92) * sin(angle))
-```
-
-Since the formula increases launch speed directly instead of knockback, hitstun isn't affected. It affects launch angle though so LSI can be affected
+### DI/LSI
+[Read here](https://github.com/rubendal/Sm4sh-Calculator/wiki/DI-and-LSI-calculation-and-controller-stick-limits)
 
 ### Knockback, speed and distance launched
 Knockback can be seen as a force vector that launches the target, the higher the knockback the speed the target is launched is faster and the distance travelled increases
