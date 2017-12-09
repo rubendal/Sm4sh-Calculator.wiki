@@ -29,7 +29,7 @@ Conditions for DI:
 * Launch angle is greater than 0.17 rad
 
 ```
-atan2(vertical launch speed, horizontal launch speed) ± 0.19 * abs(stick X * vertical launch speed - stick Y * horizontal launch speed) / launch speed
+atan2(vertical launch speed, horizontal launch speed) ± 0.17 * abs(stick X * vertical launch speed - stick Y * horizontal launch speed) / launch speed
 
 Minus sign used when (stick Y * horizontal launch speed - stick X * vertical launch speed) < 0
 
