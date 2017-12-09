@@ -39,8 +39,8 @@ Plus sign used when (stick Y * horizontal launch speed - stick X * vertical laun
 | Variable/Function | Value |
 | --- | --- |
 | launch speed | Total launch speed (KB * 0.03) |
-| vertical launch speed | Vertical component of launch speed ( (KB * 0.03) * sin(angle)) |
-| horizontal launch speed | Horizontal component of launch speed ( (KB * 0.03) * cos(angle)) |
+| vertical launch speed | Vertical component of launch speed with gravity boost ((KB * 0.03) * sin(angle)) + (gravity - 0.075) * 5 |
+| horizontal launch speed | Horizontal component of launch speed ((KB * 0.03) * cos(angle)) |
 | stick X | Control stick X position sensitivity value |
 | stick Y | Control stick Y position sensitivity value |
 | abs | Absolute value function |
