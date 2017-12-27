@@ -18,16 +18,16 @@ themes.json is the file that contains the list of themes, this file will be need
 ### Create your CSS and add theme to themes.json
 Even if this is a tutorial I don't need to explain how to make/edit a CSS file, you can go to Youtube for that part :^)
 
-When finished put your CSS files in a folder in the css directory named as your theme and add a new element in the JSON file that includes the name of your theme, the main CSS file path and if you made additional stylesheets for different screensizes you can set them using the style(2-4) and media(2-4) values
+When finished put your CSS file in a folder in the css directory named as your theme and add a new element in the JSON file that includes the name of your theme
 
-### Create a pull request or send me the files
-If you have a Github account you can easily create a pull request for me to check your files and merge it
+### Create a pull request or send me the file
+If you have a Github account you can easily create a pull request for me to check your file and merge it
 
 Be aware that your pull request will be denied if:
 
 * You edited anything else, including the current CSS files
 * You deleted another person's themes or the default ones
-* You didn't put your CSS file(s) in a folder inside the css directory
+* You didn't put your CSS file in a folder inside the css directory
 * If you downloaded or forked a previous version and didn't updated when making the pull request
 
-If you don't have a Github account or you don't want to make a pull request you can share me your CSS files and the themes.json file somewhere like Google Drive and DM me on [Twitter](https://twitter.com/Ruben_dal) the link
+If you don't have a Github account or you don't want to make a pull request you can share me your CSS file and the themes.json file somewhere like Google Drive and DM me on [Twitter](https://twitter.com/Ruben_dal) the link
