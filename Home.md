@@ -9,5 +9,5 @@ The wiki is to solve doubts regarding some terms used and documenting research a
 * [Glossary](https://github.com/rubendal/Sm4sh-Calculator/wiki/Glossary)
 * [Documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/Documentation)
 * [Move Search](https://github.com/rubendal/Sm4sh-Calculator/wiki/Move-Search)
-* [TSV Generator](https://github.com/rubendal/Sm4sh-Calculator/wiki/TSV-Generator)
+* [DI/LSI documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/DI-and-LSI-calculation-and-controller-stick-limits)
 * [Reading Scripts](https://github.com/rubendal/Sm4sh-Calculator/wiki/Reading-Scripts)
