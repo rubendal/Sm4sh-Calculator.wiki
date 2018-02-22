@@ -51,7 +51,7 @@ Previous frame
 X=0, Y=1
 
 Current frame
-X=0.769231, Y=0.769231
+X=0.762712, Y=0.762712
 
 Can SDI
 ```
@@ -59,7 +59,7 @@ Can SDI
 However you cannot SDI up again after SDI'ing up-right
 ```
 Previous frame
-X=0.769231, Y=0.769231
+X=0.762712, Y=0.762712
 
 Current frame
 X=0,Y=1
@@ -71,10 +71,10 @@ It also enables you to SDI on two corners repeatedly (mostly seen on quarter-cir
 
 ```
 Previous frame
-X=-0.769231, Y=0.769231
+X=-0.762712, Y=0.762712
 
 Current frame
-X=0.769231, Y=0.769231
+X=0.762712, Y=0.762712
 
 Can SDI
 ```
@@ -121,12 +121,12 @@ SDI distance is different between controllers, just like DI/LSI which makes Wiim
 
 ## Which is the best SDI?
 
-Well it depends on the situation you are considering for the direction, for getting the maximum SDI distance you should alternate between the up-left, up-right, down-left and down-right corners for SDI
+Well it depends on the situation you are considering for the direction, for getting the maximum SDI distance you should alternate between diagonals (up-left, up-right, down-left and down-right) for SDI
 
 Why? Even if you don't get max SDI distance (unless you use Wiimote) you can move every frame and not be limited to SDI every 2 frames which gives more distance to a specific direction
 
 ```
-2 * (2 * (0.769231) * SDI multiplier) > 2 * SDI multiplier
+2 * (2 * (0.762712) * SDI multiplier) > 2 * SDI multiplier
 ```
 
 For Shield SDI just flick the stick left/right and reset it to neutral position repeatedly
