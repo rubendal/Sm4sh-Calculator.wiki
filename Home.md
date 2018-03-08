@@ -10,4 +10,5 @@ The wiki is to solve doubts regarding some terms used and documenting research a
 * [Documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/Documentation)
 * [Move Search](https://github.com/rubendal/Sm4sh-Calculator/wiki/Move-Search)
 * [DI/LSI documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/DI-and-LSI-calculation-and-controller-stick-limits)
+* [SDI documentation](https://github.com/rubendal/Sm4sh-Calculator/wiki/SDI)
 * [Reading Scripts](https://github.com/rubendal/Sm4sh-Calculator/wiki/Reading-Scripts)

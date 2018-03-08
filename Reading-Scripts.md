@@ -82,7 +82,7 @@ Asynchronous_Timer(Frames=10)
 Bit_Variable_Set(Variable=0x21000013)
 ```
 
-`Bit_Variable_Set` is an event which activates a bit flag on game memory, which is used for a lot of stuff, they can indicate autocancel frames for aerials, IASA frames for jabs and some specials and fsmashes or other stuff. `Bit_Variable_Clear` is used to remove it
+`Bit_Variable_Set` is an event which activates a bit flag on game memory, which is used for a lot of stuff, they can indicate autocancel frames for aerials, IASA frames for jabs and some specials and fsmashes, when smash attacks charges begin or other stuff. `Bit_Variable_Clear` is used to remove it
 
 ```Script_End()```
 
@@ -109,7 +109,7 @@ Change frame speed which makes animations faster or slower
 | --- | --- |
 | Frame_Speed_Multiplier | Sets frame speed to value specified |
 | Set_Frame_Duration | Sets frame speed to 1/value specified |
-| unk_B2E91D0C | Sets frame speed to value specified (used on Bayo scripts) |
+| unk_B2E91D0C | Sets frame speed to 1/value specified (used on Bayo scripts) |
 
 #### Hitboxes
 
@@ -122,7 +122,10 @@ Change frame speed which makes animations faster or slower
 | Collateral_Hitbox | A hitbox that cannot damage the character that is being thrown |
 | Extended_Collateral_Hitbox | A hitbox that cannot damage the character that is being thrown which is stretched to a second point with 3 additional values, they don't interpolate |
 | Special_Hitbox2 | A special hitbox that has an additional parameter compared to Special_Hitbox |
-| Set_Weight | Adds the Set Weight flag to hitboxes declared before, doesn't work on throws |
+| Set_Weight_All_Hitboxes | Adds the Set Weight flag to hitboxes declared before, doesn't work on throws |
+| Set_Weight_Hitbox | Adds the Set Weight flag to hitbox ID declared before, doesn't work on throws |
+| Set_Weight_Gravity_FallSpeed_All_Hitboxes | Adds the Set Weight/Gravity/Fall speed flag to hitboxes declared before, doesn't work on throws |
+| Set_Weight_Gravity_FallSpeed_Hitbox | Adds the Set Weight/Gravity/Fall speed flag to hitbox ID declared before, doesn't work on throws |
 | Delete_Hitbox | Removes hitbox with specified ID |
 | Remove_All_Hitboxes | Removes all active hitboxes |
 

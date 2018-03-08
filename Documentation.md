@@ -6,6 +6,8 @@ if not
 ```
 S = [8, 7.594, 6.782, 6.028, 5.274, 4.462, 3.766, 2.954, 2.2]
 staleness = 1 - ∑(Si/100)
+
+If move is fresh then staleness = 1.05
 ```
 
 ### Rage
@@ -64,6 +66,26 @@ hitstun = floor(knockback * 0.4) - 1
 Add +1 if the attack causes tumble but not cause reeling effect
 
 Add +1 if hit with an electric attack
+
+### Sakurai Angle (361 angle)
+*In-game param: battle_object, name 17, value: 0.79*
+
+*In-game param: battle_object, name 18, value: 40*
+
+*In-game param: battle_object, name 19, value: 60*
+
+*In-game param: battle_object, name 20, value: 88*
+
+
+```
+If opponent is in the air, launchAngle = 45
+
+If opponent is grounded then
+
+If KB < 60, launchAngle = 0
+
+launchAngle = min((kb - 60) / (88 - 60) * 40 + 1, 40)
+```
 
 ### Shield damage
 *In-game param: fighter_param_common, name 202, value: 1.19*
@@ -169,7 +191,7 @@ Jab lock mechanic: During non-teched tumble bouncing with a surface, the attacke
 
 This can be used 3 times in a row, the target will be forced to standard get up and cannot use other get up options
 
-Some examples of these cases:
+Some examples of these cases on flat ground:
 * 361 angle moves that deal less than 60 KB (below 60 KB these attacks have a launch angle of 0 degrees)
 * Spikes that deal less or equal than 80 KB
 * Moves with angle 0 or 180 degrees
