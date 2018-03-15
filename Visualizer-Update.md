@@ -20,6 +20,7 @@ So I made an update with an implementation without using external libraries (usi
     * Doesn't show duplicated tooltips for launch coordinates
     * Best DI vector field displays tooltip with best DI angle and position coordinate
     * Displays up to 5 tooltips on points closest to the mouse pointer position
+* Can save visualizer display as an image with right click
 
 Bug fixes for the KO Calculator included on this update:
 * Previous version had a bug which used a lower % distance calculation (around 0.02%), which made visualizer not use the KO marker and inaccurate distance calculation
