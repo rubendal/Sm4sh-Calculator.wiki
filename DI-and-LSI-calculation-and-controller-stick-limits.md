@@ -26,7 +26,7 @@ Also due to deadzones if the value is lower than is between -0.2 and 0.2 it is s
 Conditions for DI:
 * Stick X and Y aren't 0
 * The opponent's kinetic handler is in the air (the opponent doesn't slide on the ground after hitlag) and the attack causes tumble
-* Launch angle is greater than 0.17 rad
+* Launch angle is greater than 9.74°
 
 ```
 atan2(vertical launch speed, horizontal launch speed) ± 0.17 * abs(stick X * vertical launch speed - stick Y * horizontal launch speed) / launch speed
