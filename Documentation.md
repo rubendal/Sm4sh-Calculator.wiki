@@ -224,7 +224,7 @@ horizontalLaunchSpeed = (knockback * cos(launchAngle) * 0.03) * LSI
 verticalLaunchSpeed = ((((knockback * sin(launchAngle)) * 0.03)) * LSI) + gravityBoost
 ```
 
-Launch speed decreases each frame using a decay value until speed equals 0 or the character enters an input out of hitstun
+Launch speed decreases each frame using a decay value until speed equals 0
 
 *In-game param: fighter_param_common, name 290, value: 0.051*
 ```
