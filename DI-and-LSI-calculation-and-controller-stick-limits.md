@@ -8,7 +8,7 @@ In this page formulas for stick sensitivity, DI and LSI are explained (also leav
 
 ### Stick sensitivity
 
-Game stores stick position values as a byte which goes from -128 to 127, negative values represent left for the horizontal axis (X axis) and down for the vertical axis (Y axis), positive values represent right for X axis and up for Y axis.
+Game stores stick position values as a byte which goes from -127 to 127, negative values represent left for the horizontal axis (X axis) and down for the vertical axis (Y axis), positive values represent right for X axis and up for Y axis.
 
 This byte values are then converted to float values by dividing them with the sensitivity scale parameter 118
 
