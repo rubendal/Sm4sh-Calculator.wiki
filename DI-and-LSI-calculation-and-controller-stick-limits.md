@@ -12,19 +12,21 @@ Game stores stick position values as a byte which goes from -127 to 127, negativ
 
 This byte values are then converted to float values by dividing them with the sensitivity scale parameter 118
 
-```
 Smash 4
+```
 stick X = Stick X position / 118
 stick Y = Stick Y position / 118
+```
 
 Smash Ultimate
+```
 stick X = Stick X position / 120
 stick Y = Stick Y position / 120
 ```
 
 If a value is higher than 1 or lower than -1 it is set to 1 or -1 respectively
 
-Also due to deadzones if the value is lower than is between -0.2 and 0.2 it is set to 0
+Also due to deadzones if the value is between -0.2 and 0.2 it is set to 0
 
 ### DI
 
