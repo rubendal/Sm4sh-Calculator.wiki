@@ -70,7 +70,7 @@ If stick Y < 0
 
 Of all controllers usable on Smash, the Wiimote (and Smashbox) use digital inputs for the control stick, while the rest are analog
 
-Analog sticks work can have different X and Y positions that go from -127 to 128 on X and Y which can be seen as a Cartesian coordinate system with the stick position as a point on it
+Analog sticks work can have different X and Y positions that go from -127 to 127 on X and Y which can be seen as a Cartesian coordinate system with the stick position as a point on it
 
 [[img/stick.png]]
 
